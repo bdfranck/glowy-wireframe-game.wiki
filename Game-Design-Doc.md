@@ -1,1 +1,1 @@
-This game is an infinite runner. As the game progresses It gets increasingly hard until you die. When die you can restart.
+This game is an infinite runner. As the game progresses It gets increasingly hard until you die. When die you can restart. But when you die in real life there is no going back.
